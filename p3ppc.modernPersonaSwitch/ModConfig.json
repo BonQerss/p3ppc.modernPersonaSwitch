@@ -1,0 +1,19 @@
+{
+  "ModId": "p3ppc.modernPersonaSwitch",
+  "ModName": "Modern Persona Switch",
+  "ModAuthor": "NORADEX",
+  "ModVersion": "1.0.0",
+  "ModDescription": "Lets you switch Personas more than once per turn while keeping One More rules in place.",
+  "ModDll": "p3ppc.modernPersonaSwitch.dll",
+  "CanUnload": false,
+  "HasExports": false,
+  "IsLibrary": false,
+  "ModDependencies": [
+    "reloaded.sharedlib.hooks",
+    "Reloaded.Memory.SigScan.ReloadedII"
+  ],
+  "OptionalDependencies": [],
+  "SupportedAppId": [
+    "p3p.exe"
+  ]
+}
