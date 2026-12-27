@@ -1,10 +1,11 @@
 {
   "ModId": "p3ppc.modernPersonaSwitch",
   "ModName": "Modern Persona Switch",
-  "ModAuthor": "NORADEX",
+  "ModAuthor": "Noradex",
   "ModVersion": "1.0.0",
-  "ModDescription": "Lets you switch Personas more than once per turn while keeping One More rules in place.",
+  "ModDescription": "Switch Personas as often as you like before acting, like in the newer games.",
   "ModDll": "p3ppc.modernPersonaSwitch.dll",
+  "ModIcon": "Preview.png",
   "CanUnload": false,
   "HasExports": false,
   "IsLibrary": false,
@@ -15,5 +16,12 @@
   "OptionalDependencies": [],
   "SupportedAppId": [
     "p3p.exe"
-  ]
+  ],
+  "PluginData": {
+    "GameBanana": {
+      "ItemType": "Mod",
+      "ItemId": 764431
+    }
+  },
+  "ProjectUrl": "https://gamebanana.com/mods/764431"
 }
